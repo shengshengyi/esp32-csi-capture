@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/CMakeFiles/bootloader
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/CMakeFiles/bootloader.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/CMakeFiles/bootloader-complete.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

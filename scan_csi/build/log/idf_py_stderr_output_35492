@@ -1,0 +1,39 @@
+CMake Error at D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/component.cmake:228 (message):
+  CMake Warning (dev) at build_properties.temp.cmake:8:
+
+    Syntax Warning in cmake code at column 106
+
+  
+
+    Argument not separated from preceding token by whitespace.
+
+  Call Stack (most recent call first):
+
+    D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/scripts/component_get_requirements.cmake:3 (include)
+
+  This warning is for project developers.  Use -Wno-dev to suppress it.
+
+
+
+  CMake Error at
+  E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/CMakeLists.txt:3:
+
+
+    Parse error.  Expected a command name, got quoted argument with text ".".
+
+  Call Stack (most recent call first):
+
+    D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/scripts/component_get_requirements.cmake:107 (include)
+    D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/scripts/component_get_requirements.cmake:160 (__component_get_requirements)
+
+  
+
+
+
+Call Stack (most recent call first):
+  D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/build.cmake:606 (__component_get_requirements)
+  D:/Espressif/frameworks/esp-idf-v5.2.5/tools/cmake/project.cmake:612 (idf_build_process)
+  CMakeLists.txt:12 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed
