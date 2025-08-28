@@ -1,0 +1,194 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM13 instead...[0m
+[0;33m--- esp-idf-monitor 1.7.0 on \\.\COM13 921600[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40805524: [0;33mrv_utils_wait_for_intr[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/riscv/include/riscv/rv_utils.h[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/cpu.c[0m[0m:[1;31m143[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[1;31m--- Error: ClearCommError failed (PermissionError(13, '设备不识别此命令。', None, 22))[0m
+[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x42009464: [0;33mapp_main[0m[0m at [0;32mE:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/main/app_main.c[0m[0m:[1;31m245[0m
+[0m--- 0x4080715b: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x408004e4: [0;33mpanic_abort[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/panic.c[0m[0m:[1;31m466[0m
+[0m--- 0x40807166: [0;33m__ubsan_include[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpuoaevmq8"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpuoaevmq8': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpq0qwm3mt"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpq0qwm3mt': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpg70967cm"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpg70967cm': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpq0mrh2ct"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpq0mrh2ct': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x42009464: [0;33mapp_main[0m[0m at [0;32mE:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/main/app_main.c[0m[0m:[1;31m245[0m
+[0m--- 0x4080715b: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x408004e4: [0;33mpanic_abort[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/panic.c[0m[0m:[1;31m466[0m
+[0m--- 0x40807166: [0;33m__ubsan_include[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmps3j7kahk"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmps3j7kahk': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpn9n0pl5b"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpn9n0pl5b': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp94n453nq"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp94n453nq': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0m--- 0x42009464: [0;33mapp_main[0m[0m at [0;32mE:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/main/app_main.c[0m[0m:[1;31m245[0m
+[0m--- 0x4080715b: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/esp_err.c[0m[0m:[1;31m50[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x408004e4: [0;33mpanic_abort[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/panic.c[0m[0m:[1;31m466[0m
+[0m--- 0x40807166: [0;33m__ubsan_include[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/ubsan.c[0m[0m:[1;31m313[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp4vpkb_sk"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp4vpkb_sk': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpeczqhs6y"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpeczqhs6y': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m

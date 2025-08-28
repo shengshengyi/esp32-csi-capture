@@ -1,0 +1,126 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM13 instead...[0m
+[0;33m--- esp-idf-monitor 1.7.0 on \\.\COM13 921600[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40805524: [0;33mrv_utils_wait_for_intr[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/riscv/include/riscv/rv_utils.h[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/cpu.c[0m[0m:[1;31m143[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp30gywxjx"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp30gywxjx': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwj4gbxua"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwj4gbxua': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwr6bsjlm"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwr6bsjlm': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpo6hqq18v"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpo6hqq18v': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpblc7kujv"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpblc7kujv': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwzk83pu3"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpwzk83pu3': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpz2vz39ts"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpz2vz39ts': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp2mj9dub2"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp2mj9dub2': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpn90r8jdq"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpn90r8jdq': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40809a72: [0;33mxTaskRemoveFromEventList[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m3958[0m
+[0m--- 0x40807fa4: [0;33mxQueueSemaphoreTake[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/queue.c[0m[0m:[1;31m1763[0m
+[0m--- 0x40808a58: [0;33mxEventGroupWaitBits[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/event_groups.c[0m[0m:[1;31m346[0m
+[0m--- 0x40028192: [0;33m__retarget_lock_release_recursive[0m[0m in [0;32mROM[0m
+[0m--- 0x42007742: [0;33mconsole_write[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.2.5/components/vfs/vfs_console.c[0m[0m:[1;31m73[0m
+[0m--- 0x40800001: [0;33m_vector_table[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\other\\pyproject\\WIFI-SCI-Indoor-Positioning-localdevice\\esp-csi\\examples\\get-started\\csi_recv_router_local\\build\\csi_recv_router_local.elf', '-ex', 'target remote | "D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c6 "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpnqpvr8zi"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b"\r\nwarning: could not convert 'main' from the host encoding (CP1252) to UTF-32.\r\nThis normally should not happen, please file a bug report.\r\nerror starting child process 'D:\\Espressif\\python_env\\idf5.2_py3.12_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c6 C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpnqpvr8zi': CreateProcess: No such file or directory\r\nNo stack.\r\n"
+
+[0m
+[0m--- 0x4001975a: [0;33msoftware_reset_cpu[0m[0m in [0;32mROM[0m

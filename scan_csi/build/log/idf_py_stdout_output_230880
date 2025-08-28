@@ -1,0 +1,105 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D E:\other\pyproject\WIFI-SCI-Indoor-Positioning-localdevice\esp-csi\examples\get-started\scan_csi\build\bootloader\esp-idf\esptool_py && D:\Espressif\python_env\idf5.2_py3.12_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.2.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader/bootloader.bin"
+Bootloader binary size 0x56d0 bytes. 0x2930 bytes (32%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj 
+ccache D:\Espressif\tools\riscv32-esp-elf\esp-13.2.0_20230928\riscv32-esp-elf\bin\riscv32-esp-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"v5.2.5-dirty\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -IE:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/config -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/newlib/platform_include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/config/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/config/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/config/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/portable/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/freertos/esp_additions/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/include/soc -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/include/soc/esp32c6 -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/port/esp32c6/. -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_hw_support/port/esp32c6/private_include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/heap/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/soc/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/soc/esp32c6 -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/soc/esp32c6/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/hal/platform_port/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/hal/esp32c6/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/hal/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_rom/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_rom/include/esp32c6 -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_rom/esp32c6 -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_common/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/port/soc -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/port/include/riscv -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_system/port/include/private -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/riscv/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/include/apps -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/include/apps/sntp -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/lwip/src/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/port/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/port/freertos/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/port/esp32xx/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/port/esp32xx/include/arch -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/lwip/port/esp32xx/include/sys -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_wifi/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_wifi/wifi_apps/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_event/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_phy/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_phy/esp32c6/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_netif/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/nvs_flash/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/spi_flash/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_partition/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_timer/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/deprecated -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/analog_comparator/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/dac/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/gpio/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/gptimer/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/i2c/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/i2s/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/ledc/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/mcpwm/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/parlio/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/pcnt/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/rmt/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/sdio_slave/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/sdmmc/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/sigma_delta/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/spi/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/temperature_sensor/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/touch_sensor/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/twai/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/uart/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/driver/usb_serial_jtag/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_pm/include -ID:/Espressif/frameworks/esp-idf-v5.2.5/components/esp_ringbuf/include -march=rv32imac_zicsr_zifencei  -fdiagnostics-color=always -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -nostartfiles -O2 -fmacro-prefix-map=E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi=. -fmacro-prefix-map=D:/Espressif/frameworks/esp-idf-v5.2.5=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj -MF esp-idf\main\CMakeFiles\__idf_main.dir\app_main.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj -c E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c
+In file included from E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:14:
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c: In function 'uart_command_task':
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:291:27: error: format '%s' expects a matching 'char *' argument [-Werror=format=]
+  291 | #define LOG_COLOR(COLOR)  "\033[0;" COLOR "m"
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:294:27: note: in expansion of macro 'LOG_COLOR'
+  294 | #define LOG_COLOR_E       LOG_COLOR(LOG_COLOR_RED)
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:308:37: note: in expansion of macro 'LOG_COLOR_E'
+  308 | #define LOG_FORMAT(letter, format)  LOG_COLOR_ ## letter #letter " (%" PRIu32 ") %s: " format LOG_RESET_COLOR "\n"
+      |                                     ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:436:86: note: in expansion of macro 'LOG_FORMAT'
+  436 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                      ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:464:41: note: in expansion of macro 'ESP_LOG_LEVEL'
+  464 |         if ( LOG_LOCAL_LEVEL >= level ) ESP_LOG_LEVEL(level, tag, format, ##__VA_ARGS__); \
+      |                                         ^~~~~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:368:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  368 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:25: note: in expansion of macro 'ESP_LOGI'
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      |                         ^~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:291:27: error: format '%s' expects a matching 'char *' argument [-Werror=format=]
+  291 | #define LOG_COLOR(COLOR)  "\033[0;" COLOR "m"
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:295:27: note: in expansion of macro 'LOG_COLOR'
+  295 | #define LOG_COLOR_W       LOG_COLOR(LOG_COLOR_BROWN)
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:308:37: note: in expansion of macro 'LOG_COLOR_W'
+  308 | #define LOG_FORMAT(letter, format)  LOG_COLOR_ ## letter #letter " (%" PRIu32 ") %s: " format LOG_RESET_COLOR "\n"
+      |                                     ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:437:86: note: in expansion of macro 'LOG_FORMAT'
+  437 |         else if (level==ESP_LOG_WARN )      { esp_log_write(ESP_LOG_WARN,       tag, LOG_FORMAT(W, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                      ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:464:41: note: in expansion of macro 'ESP_LOG_LEVEL'
+  464 |         if ( LOG_LOCAL_LEVEL >= level ) ESP_LOG_LEVEL(level, tag, format, ##__VA_ARGS__); \
+      |                                         ^~~~~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:368:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  368 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:25: note: in expansion of macro 'ESP_LOGI'
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      |                         ^~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:1: error: format '%s' expects a matching 'char *' argument [-Werror=format=]
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      | ^          
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:308:59: note: in definition of macro 'LOG_FORMAT'
+  308 | #define LOG_FORMAT(letter, format)  LOG_COLOR_ ## letter #letter " (%" PRIu32 ") %s: " format LOG_RESET_COLOR "\n"
+      |                                                           ^~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:464:41: note: in expansion of macro 'ESP_LOG_LEVEL'
+  464 |         if ( LOG_LOCAL_LEVEL >= level ) ESP_LOG_LEVEL(level, tag, format, ##__VA_ARGS__); \
+      |                                         ^~~~~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:368:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  368 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:25: note: in expansion of macro 'ESP_LOGI'
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      |                         ^~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:1: error: format '%s' expects a matching 'char *' argument [-Werror=format=]
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      | ^          
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:308:59: note: in definition of macro 'LOG_FORMAT'
+  308 | #define LOG_FORMAT(letter, format)  LOG_COLOR_ ## letter #letter " (%" PRIu32 ") %s: " format LOG_RESET_COLOR "\n"
+      |                                                           ^~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:464:41: note: in expansion of macro 'ESP_LOG_LEVEL'
+  464 |         if ( LOG_LOCAL_LEVEL >= level ) ESP_LOG_LEVEL(level, tag, format, ##__VA_ARGS__); \
+      |                                         ^~~~~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:368:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  368 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:25: note: in expansion of macro 'ESP_LOGI'
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      |                         ^~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:291:27: error: format '%s' expects a matching 'char *' argument [-Werror=format=]
+  291 | #define LOG_COLOR(COLOR)  "\033[0;" COLOR "m"
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:296:27: note: in expansion of macro 'LOG_COLOR'
+  296 | #define LOG_COLOR_I       LOG_COLOR(LOG_COLOR_GREEN)
+      |                           ^~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:308:37: note: in expansion of macro 'LOG_COLOR_I'
+  308 | #define LOG_FORMAT(letter, format)  LOG_COLOR_ ## letter #letter " (%" PRIu32 ") %s: " format LOG_RESET_COLOR "\n"
+      |                                     ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:440:86: note: in expansion of macro 'LOG_FORMAT'
+  440 |         else                                { esp_log_write(ESP_LOG_INFO,       tag, LOG_FORMAT(I, format), esp_log_timestamp(), tag, ##__VA_ARGS__); } \
+      |                                                                                      ^~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:464:41: note: in expansion of macro 'ESP_LOG_LEVEL'
+  464 |         if ( LOG_LOCAL_LEVEL >= level ) ESP_LOG_LEVEL(level, tag, format, ##__VA_ARGS__); \
+      |                                         ^~~~~~~~~~~~~
+D:/Espressif/frameworks/esp-idf-v5.2.5/components/log/include/esp_log.h:368:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  368 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format, ##__VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/main/app_main.c:131:25: note: in expansion of macro 'ESP_LOGI'
+  131 |                         ESP_LOGI(TAG, "Raw buffer: '%s' (hex: ");
+      |                         ^~~~~~~~
+cc1.exe: some warnings being treated as errors
+ninja: build stopped: subcommand failed.

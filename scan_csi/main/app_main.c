@@ -66,79 +66,200 @@ typedef wifi_pkt_rx_ctrl_t wifi_pkt_rx_ctrl_phy_t;
 
 // Capture timer callback
 // UART command receive task
-static void uart_command_task(void *pvParameters)
-{
-    uint8_t data[128];
-    int length = 0;
+    void uart_command_task(void *pvParameters) {
+        char cmd_buffer[32];
+        int buffer_index = 0;
+        const char *start_cmd = "star";
+        const char *stop_cmd = "stop";
 
-    while (1) {
-        // Read data from UART
-        length = uart_read_bytes(UART_NUM_0, data, sizeof(data)-1, 20 / portTICK_PERIOD_MS);
-        if (length > 0) {
-            // Check protocol start
-            if (data[0] == PROTOCOL_START && data[length-1] == PROTOCOL_END) {
-                uint8_t version = data[1];
-                uint8_t cmd = data[2];
-                uint8_t checksum = data[length-2];
+        while (1) {
+            uint8_t data;
+            int len = uart_read_bytes(UART_NUM_0, &data, 1, 20 / portTICK_PERIOD_MS);
+            if (len > 0) {
+                ESP_LOGI(TAG, "Received raw byte: 0x%02X ('%c')", (unsigned char)data, isprint(data) ? data : '.');
+                // Echo received character for debugging
+                uart_write_bytes(UART_NUM_0, &data, 1);
 
-                // Verify checksum
-                uint8_t calculated_checksum = 0;
-                for (int i = 1; i < length-2; i++) {
-                    calculated_checksum ^= data[i];
-                }
+                if (data == '\n' || buffer_index >= sizeof(cmd_buffer) - 1) {
+                    // Null-terminate the string
+                    cmd_buffer[buffer_index] = '\0';
+                    ESP_LOGI(TAG, "Received raw command: '%s'", cmd_buffer);
 
-                if (calculated_checksum == checksum && version == PROTOCOL_VERSION) {
-                    // Process command
-                    switch(cmd) {
-                        case CMD_START_CAPTURE:
-                            if (current_state != STATE_CAPTURING) {
-                                current_state = STATE_CAPTURING;
-                                csi_data_count = 0;
-                                ESP_LOGI(TAG, "Received start command. Starting CSI capture.");
-                                // Send acknowledgment
-                                uint8_t ack[] = {PROTOCOL_START, PROTOCOL_VERSION, CMD_ACK, 0x01, 0x00, 0x00, calculated_checksum, PROTOCOL_END};
-                                uart_write_bytes(UART_NUM_0, (const char*)ack, sizeof(ack));
-                            }
-                            break;
-                        case CMD_STOP_CAPTURE:
-                            if (current_state == STATE_CAPTURING) {
-                                current_state = STATE_STOPPED;
-                                ESP_LOGI(TAG, "Received stop command. Stopping CSI capture. Total captured: %" PRIu32, csi_data_count);
-                                // Send acknowledgment
-                                uint8_t ack[] = {PROTOCOL_START, PROTOCOL_VERSION, CMD_ACK, 0x02, 0x00, 0x00, calculated_checksum, PROTOCOL_END};
-                                uart_write_bytes(UART_NUM_0, (const char*)ack, sizeof(ack));
-                            }
-                            break;
-                        case CMD_STATUS:
-                            {
-                                // Send status response
-                                uint8_t status[] = {
-                                    PROTOCOL_START, PROTOCOL_VERSION, CMD_STATUS,
-                                    current_state, 
-                                    (csi_data_count >> 24) & 0xFF, (csi_data_count >> 16) & 0xFF,
-                                    (csi_data_count >> 8) & 0xFF, csi_data_count & 0xFF,
-                                    0x00, PROTOCOL_END
-                                };
-                                // Calculate checksum
-                                status[8] = 0;
-                                for (int i = 1; i < 8; i++) {
-                                    status[8] ^= status[i];
-                                }
-                                uart_write_bytes(UART_NUM_0, (const char*)status, sizeof(status));
-                            }
-                            break;
-                        default:
-                            ESP_LOGW(TAG, "Received unknown command: 0x%02X", cmd);
-                            break;
+                    // Trim whitespace and newline characters
+                    char *trimmed = cmd_buffer;
+                    while (isspace((unsigned char)*trimmed)) trimmed++;
+                    char *end = trimmed + strlen(trimmed) - 1;
+                    while (end > trimmed && isspace((unsigned char)*end)) end--;
+                    *(end + 1) = '\0';
+                    ESP_LOGI(TAG, "Trimmed command: '%s'", trimmed);
+
+                    // Debug log for received command
+                    ESP_LOGI(TAG, "Received command: '%s' (trimmed: '%s')", cmd_buffer, trimmed);
+                    // Check for start command
+                    if (strcmp(trimmed, start_cmd) == 0) {
+                        if (current_state == STATE_WAITING_FOR_START) {
+                            current_state = STATE_CAPTURING;
+                            ESP_LOGI(TAG, "Received start command. Starting CSI capture...");
+                            // Send acknowledgment
+                            uart_write_bytes(UART_NUM_0, "ACK:start\n", strlen("ACK:start\n"));
+                        }
                     }
-                } else {
-                    ESP_LOGW(TAG, "Invalid command packet or checksum mismatch");
+                    // Check for stop command
+                    else if (strcmp(trimmed, stop_cmd) == 0) {
+                        if (current_state == STATE_CAPTURING) {
+                            current_state = STATE_STOPPED;
+                            ESP_LOGI(TAG, "Received stop command. Stopping CSI capture... Total captured: %" PRIu32, csi_data_count);
+                            // Send acknowledgment
+                            uart_write_bytes(UART_NUM_0, "ACK:stop\n", strlen("ACK:stop\n"));
+                        }
+                    }
+                    // Unknown command
+                    else if (buffer_index > 0) {
+                        ESP_LOGW(TAG, "Unknown command: %s", trimmed);
+                        uart_write_bytes(UART_NUM_0, "ACK:unknown\n", strlen("ACK:unknown\n"));
+                    }
+
+                    // Reset buffer
+                    buffer_index = 0;
+                } else if (data != '\r') {
+                    // Ignore carriage returns, add other characters to buffer with overflow protection
+                    if (buffer_index < sizeof(cmd_buffer) - 1) {
+                        // Log raw received byte
+                        ESP_LOGI(TAG, "Received byte: 0x%02X ('%c')", (unsigned char)data, isprint(data) ? data : '.');
+                        cmd_buffer[buffer_index++] = data;
+                        // Log raw byte in hex
+                        ESP_LOGI(TAG, "Added to buffer: 0x%02X ('%c')", (unsigned char)data, isprint((unsigned char)data) ? data : '.');
+
+                        // Debug log for buffer state
+                        char dbg_buf[buffer_index + 1];
+                        memcpy(dbg_buf, cmd_buffer, buffer_index);
+                        dbg_buf[buffer_index] = '\0';
+                        ESP_LOGI(TAG, "Current buffer: '%s' (length: %d)", dbg_buf, buffer_index);
+
+                        // Check if current buffer matches command
+                        char temp_buf[buffer_index + 1];
+                        memcpy(temp_buf, cmd_buffer, buffer_index);
+                        temp_buf[buffer_index] = '\0';
+                        // Log entire buffer in hex before trimming
+                        ESP_LOGI(TAG, "Raw buffer before trimming (hex):");
+                        for (int i=0; i<buffer_index; i++) {
+                            ESP_LOGI(TAG, "Buffer byte %d: 0x%02X ('%c')", i, (unsigned char)temp_buf[i], isprint((unsigned char)temp_buf[i]) ? temp_buf[i] : '.');
+                        }
+                        char *trimmed_temp = temp_buf;
+                        // Trim all non-printable characters and whitespace
+                        while (*trimmed_temp && (!isprint((unsigned char)*trimmed_temp) || isspace((unsigned char)*trimmed_temp))) {
+                            ESP_LOGI(TAG, "Trimming non-printable/whitespace: 0x%02X", (unsigned char)*trimmed_temp);
+                            trimmed_temp++;
+                        }
+                        char *end_temp = trimmed_temp + strlen(trimmed_temp) - 1;
+                        // Trim trailing non-printable characters and whitespace
+                        while (end_temp > trimmed_temp && (!isprint((unsigned char)*end_temp) || isspace((unsigned char)*end_temp))) {
+                            ESP_LOGI(TAG, "Trimming trailing non-printable/whitespace: 0x%02X", (unsigned char)*end_temp);
+                            end_temp--;
+                        }
+                        *(end_temp + 1) = '\0';
+                        ESP_LOGI(TAG, "Trimmed buffer: '%s' (original: '%s')", trimmed_temp, temp_buf);
+                        // Log each character in hex
+                        for (int i = 0; i < strlen(trimmed_temp); i++) {
+                            ESP_LOGI(TAG, "Char %d: '%c' (0x%02X)", i, trimmed_temp[i], (unsigned char)trimmed_temp[i]);
+                        }
+                        // Log command comparison results
+                        int cmd_compare = strcmp(trimmed_temp, start_cmd);
+                        ESP_LOGI(TAG, "strcmp(trimmed_temp, start_cmd): %d (expected 0)", cmd_compare);
+                        if (cmd_compare != 0) {
+                            // Log detailed comparison results
+                            int min_len = strlen(trimmed_temp) < strlen(start_cmd) ? strlen(trimmed_temp) : strlen(start_cmd);
+                            for (int i=0; i<min_len; i++) {
+                                if (trimmed_temp[i] != start_cmd[i]) {
+                                    ESP_LOGI(TAG, "Mismatch at position %d: '%c' (0x%02X) vs expected '%c' (0x%02X)", 
+                                             i, 
+                                             trimmed_temp[i], (unsigned char)trimmed_temp[i],
+                                             start_cmd[i], (unsigned char)start_cmd[i]);
+                                }
+                            }
+                            if (strlen(trimmed_temp) != strlen(start_cmd)) {
+                                ESP_LOGI(TAG, "Length mismatch: received %d, expected %d",
+                                         strlen(trimmed_temp), strlen(start_cmd));
+                            }
+                        ESP_LOGI(TAG, "start_cmd length: %d, trimmed length: %d", strlen(start_cmd), strlen(trimmed_temp));
+                        // Log each byte of trimmed command in hex
+                        ESP_LOGI(TAG, "Trimmed command bytes (hex):");
+                        for (int i=0; i<strlen(trimmed_temp); i++) {
+                            ESP_LOGI(TAG, "Byte %d: 0x%02X ('%c')", i, (unsigned char)trimmed_temp[i], isprint((unsigned char)trimmed_temp[i]) ? trimmed_temp[i] : '.');
+                        }
+
+                        // Manual comparison to avoid strcmp issues
+                        bool is_start = true;
+                        bool is_stop = true;
+                        int start_len = strlen(start_cmd);
+                        int stop_len = strlen(stop_cmd);
+                        int trim_len = strlen(trimmed_temp);
+
+                        // Check for start command
+                        if (trim_len == start_len) {
+                            for (int i=0; i<start_len; i++) {
+                                if (trimmed_temp[i] != start_cmd[i]) {
+                                    is_start = false;
+                                    break;
+                                }
+                            }
+                        } else {
+                            is_start = false;
+                        }
+
+                        // Check for stop command
+                        if (trim_len == stop_len) {
+                            for (int i=0; i<stop_len; i++) {
+                                if (trimmed_temp[i] != stop_cmd[i]) {
+                                    is_stop = false;
+                                    break;
+                                }
+                            }
+                        } else {
+                            is_stop = false;
+                        }
+
+                        if (is_start) {
+                            ESP_LOGI(TAG, "Manual comparison matched start command");
+                            current_state = STATE_CAPTURING;
+                            ESP_LOGI(TAG, "Received start command. Starting CSI capture...");
+                            uart_write_bytes(UART_NUM_0, "ACK:start\n", strlen("ACK:start\n"));
+                            uart_flush(UART_NUM_0);
+                            buffer_index = 0;
+                        } else if (is_stop) {
+                            ESP_LOGI(TAG, "Manual comparison matched stop command");
+                            current_state = STATE_STOPPED;
+                            ESP_LOGI(TAG, "Received stop command. Stopping CSI capture... Total captured: %" PRIu32, csi_data_count);
+                            uart_write_bytes(UART_NUM_0, "ACK:stop\n", strlen("ACK:stop\n"));
+                            uart_flush(UART_NUM_0);
+                            buffer_index = 0;
+                        } else {
+                            ESP_LOGI(TAG, "No command match. start_len=%d, stop_len=%d, trim_len=%d", start_len, stop_len, trim_len);
+                        // Log expected vs received bytes
+                        ESP_LOGI(TAG, "Expected start command bytes:");
+                        for (int i=0; i<start_len; i++) {
+                            ESP_LOGI(TAG, "start_cmd[%d]: 0x%02X ('%c')", i, (unsigned char)start_cmd[i], isprint((unsigned char)start_cmd[i]) ? start_cmd[i] : '.');
+                        }
+                        ESP_LOGI(TAG, "Expected stop command bytes:");
+                        for (int i=0; i<stop_len; i++) {
+                            ESP_LOGI(TAG, "stop_cmd[%d]: 0x%02X ('%c')", i, (unsigned char)stop_cmd[i], isprint((unsigned char)stop_cmd[i]) ? stop_cmd[i] : '.');
+                        }
+                        ESP_LOGI(TAG, "Received trimmed command bytes:");
+                        for (int i=0; i<trim_len; i++) {
+                            ESP_LOGI(TAG, "trimmed[%d]: 0x%02X ('%c')", i, (unsigned char)trimmed_temp[i], isprint((unsigned char)trimmed_temp[i]) ? trimmed_temp[i] : '.');
+                        }
+                        }
+
+                    } else {
+                        // Buffer overflow protection: reset buffer
+                        ESP_LOGW(TAG, "UART receive buffer overflow, resetting");
+                        buffer_index = 0;
+                    }
                 }
             }
+            vTaskDelay(10 / portTICK_PERIOD_MS);
         }
-        vTaskDelay(10 / portTICK_PERIOD_MS);
     }
-}
 
 static void capture_timer_callback(void *arg)
 {
@@ -223,9 +344,17 @@ static void wifi_csi_rx_cb(void *ctx, wifi_csi_info_t *info)
              PROTOCOL_START, PROTOCOL_VERSION, csv_len, checksum, PROTOCOL_END);
     #endif
 
+    // Format CSI data as CSV with prefix and send
+    char csi_csv[256];
+    int len = snprintf(csi_csv, sizeof(csi_csv), "CSI_DATA:%d,%d,%d,%ld\n",
+                      rx_ctrl->rssi,
+                      rx_ctrl->channel,
+                      info->len,
+                      (long)current_time);
+    uart_write_bytes(UART_NUM_0, csi_csv, len);
+
     #if DEBUG_CSI
-    ESP_LOGD(TAG, "CSI data: RSSI=%d, Channel=%d, Length=%d",
-             rx_ctrl->rssi, rx_ctrl->channel, info->len);
+    ESP_LOGD(TAG, "CSI data sent: %s", csi_csv);
     #endif
 }
 
@@ -358,18 +487,15 @@ void app_main(void)
 
     ESP_LOGI(TAG, "System initialized and waiting for start command...");
     ESP_LOGI(TAG, "Protocol version: 0x%02X", PROTOCOL_VERSION);
-    ESP_LOGI(TAG, "Waiting for上位机启动并发送开始命令...");
+    ESP_LOGI(TAG, "Waiting for上位机启动并发送开始命令...\n发送格式示例: [0xAA, 0x01, 0x01, 0x00, 0x00, 0x00, 0x01, 0x55]");
 
     // Keep main task alive
     while (1) {
-        // Update status periodically
+        // 等待阶段持续打印日志
         if (current_state == STATE_WAITING_FOR_START) {
-            ESP_LOGI(TAG, "Waiting for start command from上位机... Current count: %" PRIu32, csi_data_count);
-        } else if (current_state == STATE_CAPTURING) {
-            ESP_LOGI(TAG, "Capturing CSI data: %" PRIu32 " frames captured", csi_data_count);
-        } else if (current_state == STATE_STOPPED) {
-            ESP_LOGI(TAG, "Capture stopped. Total frames: %" PRIu32 ".", csi_data_count);
+            ESP_LOGI(TAG, "Waiting for upper machine start command... Current state: %d", current_state);
         }
+        // 其他状态保持静默，避免干扰通信
         vTaskDelay(5000 / portTICK_PERIOD_MS);
     }
 }

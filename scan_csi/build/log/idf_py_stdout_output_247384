@@ -1,0 +1,120 @@
+[0;32mI (174) esp_image: segment 3: paddr=000c3350 vaddr=408053ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40805544
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 27 2025 14:18:33[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (25) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (26) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (26) boot: Enabling RNG early entropy source...[0m
+[0;32mI (27) boot: Partition Table:[0m
+[0;32mI (27) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (28) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (29) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (29) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (30) boot: End of partition table[0m
+[0;32mI (31) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1acech (109804) map[0m
+[0;32mI (53) esp_image: segment 1: paddr=0002ad14 vaddr=40800000 size=05304h ( 21252) load[0m
+[0;32mI (59) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=93328h (602920) map[0m
+[0;32mI (174) esp_image: segment 3: paddr=000c3350 vaddr=40805304 size=12f18h ( 77592) load[0m
+[0;32mI (192) esp_image: segment 4: paddr=000d6270 vaddr=40818220 size=0392ch ( 14636) load[0m
+[0;32mI (201) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (202) boot: Disabling RNG early entropy source...[0m
+[0;32mI (203) cpu_start: Unicore app[0m
+[0;33mW (212) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (212) cpu_start: Pro cpu start user code[0m
+[0;32mI (213) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (213) cpu_start: Application information:[0m
+[0;32mI (213) cpu_start: Project name:     scan_csi[0m
+[0;32mI (214) cpu_start: App version:      fef1328-dirty[0m
+[0;32mI (214) cpu_start: Compile time:     Aug 27 2025 14:18:20[0m
+[0;32mI (215) cpu_start: ELF file SHA256:  4d4bbd7d2...[0m
+[0;32mI (216) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (216) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (217) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (217) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (218) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (219) heap_init: At 40820F50 len 0005B6C0 (365 KiB): RAM[0m
+[0;32mI (220) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (220) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: generic[0m
+[0;32mI (222) spi_flash: flash io: dio[0m
+[0;33mW (222) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (224) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (225) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (226) coexist: coex firmware version: 994b23e[0m
+[0;32mI (226) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (227) main_task: Started on CPU0[0m
+[0;32mI (227) main_task: Calling app_main()[0m
+[0;32mI (233) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (234) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (235) wifi:wifi driver task: 40829c24, prio:23, stack:6656, core=0[0m
+[0;32mI (237) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (238) wifi:wifi certification version: v7.0[0m
+[0;32mI (238) wifi:config NVS flash: enabled[0m
+[0;32mI (238) wifi:config nano formating: disabled[0m
+[0;32mI (238) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (239) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (240) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (240) wifi:Init management short buffer num: 32[0m
+[0;32mI (241) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (241) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (242) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (242) wifi:Init static rx buffer num: 10[0m
+[0;32mI (242) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (244) wifi_init: rx ba win: 6[0m
+[0;32mI (244) wifi_init: tcpip mbox: 32[0m
+[0;32mI (244) wifi_init: udp mbox: 6[0m
+[0;32mI (244) wifi_init: tcp mbox: 6[0m
+[0;32mI (245) wifi_init: tcp tx win: 5760[0m
+[0;32mI (245) wifi_init: tcp rx win: 5760[0m
+[0;32mI (246) wifi_init: tcp mss: 1440[0m
+[0;32mI (246) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (247) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (248) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (339) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (340) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (340) wifi:(agc)0x600a7128:0xd20e4800, min.avgNF:0xce->0xd2(dB), RCalCount:0xe3, min.RRssi:0x800(-128.00)[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (343) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (343) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (344) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (344) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (344) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (345) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (345) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (346) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (346) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (348) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (348) wifi:enable tsf[0m
+[0;32mI (348) scan_csi: WiFi initialized in station mode[0m
+[0;32mI (349) scan_csi: UART initialized with protocol support[0m
+[0;32mI (350) ESPNOW: espnow [version: 1.0] init[0m
+[0;32mI (350) scan_csi: ESP-NOW initialized with target router MAC[0m
+[0;32mI (354) scan_csi: Connected to WiFi router[0m
+antenna_id,x_pos,y_pos,z_pos,timestamp,rssi,noise_floor,channel,data
+[0;32mI (365) scan_csi: CSI data capture started. Use serial monitor to capture output and save as CSV.[0m
+[0;32mI (375) scan_csi: CSI capture started for 60 seconds.[0m
+[0;32mI (380) scan_csi: CSI capture initialized successfully[0m
+[0;32mI (386) scan_csi: Protocol version: 0x01, Start byte: 0xAA, End byte: 0x55[0m
+[0;32mI (394) scan_csi: Waiting for target router communication...[0m
+[0;32mI (400) scan_csi: System initialized and waiting for start command...[0m
+[0;32mI (407) scan_csi: Protocol version: 0x01[0m
+[0;32mI (412) scan_csi: Waiting for上位机启动并发送开始命令...
+发送格式示例: [0xAA, 0x01, 0x01, 0x00, 0x00, 0x00, 0x01, 0x55][0m
+[0;32mI (425) scan_csi: Waiting for upper machine start command... Current state: 0[0m
+[0;32mI (5433) scan_csi: Waiting for upper machine start command... Current state: 0[0m
+[0;32mI (10433) scan_csi: Waiting for upper machine start command... Current state: 0[0m

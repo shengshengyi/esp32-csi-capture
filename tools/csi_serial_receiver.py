@@ -8,6 +8,7 @@ import threading
 import tkinter as tk
 from tkinter import ttk, messagebox, scrolledtext
 from datetime import datetime
+import queue
 
 # Configure logging
 logging.basicConfig(level=logging.INFO,
@@ -46,9 +47,13 @@ class CSIReceiverUI:
         self.csv_file = None
         self.csv_writer = None
         self.current_file = ""
+        self.csv_buffer = []
+        self.buffer_size = 200
         self.receive_thread = None
         self.running = False
         self.system_state = STATE_WAITING_FOR_START
+        self.data_queue = queue.Queue(maxsize=1000)
+        self.processing_thread = None
 
         # Create UI elements
         self.create_widgets()
@@ -56,6 +61,8 @@ class CSIReceiverUI:
         # Start status update thread
         self.status_thread = threading.Thread(target=self.update_status, daemon=True)
         self.status_thread.start()
+        self.processing_thread = threading.Thread(target=self.process_queue, daemon=True)
+        self.processing_thread.start()
 
     def create_widgets(self):
         # Create main frame
@@ -121,8 +128,12 @@ class CSIReceiverUI:
         self.log_text.config(state=tk.DISABLED)
 
     def log_message(self, message):
-        """Add message to log text widget"""
+        """Add message to log text widget with line limit"""
         self.log_text.config(state=tk.NORMAL)
+        # Keep only last 1000 lines
+        line_count = int(self.log_text.index('end-1c').split('.')[0])
+        if line_count > 1000:
+            self.log_text.delete('1.0', '2.0')
         self.log_text.insert(tk.END, message + "\n")
         self.log_text.see(tk.END)
         self.log_text.config(state=tk.DISABLED)
@@ -132,16 +143,18 @@ class CSIReceiverUI:
         if not self.connected:
             try:
                 self.serial_port = serial.Serial(
-                    port=self.port_var.get(),
-                    baudrate=int(self.baud_var.get()),
-                    timeout=0.1,
-                    parity=serial.PARITY_NONE,
-                    stopbits=serial.STOPBITS_ONE,
-                    bytesize=serial.EIGHTBITS
-                )
+            port=self.port_var.get(),
+            baudrate=int(self.baud_var.get()),
+            timeout=0.5,
+            inter_byte_timeout=0.1,
+            parity=serial.PARITY_NONE,
+            stopbits=serial.STOPBITS_ONE,
+            bytesize=serial.EIGHTBITS
+        )
                 self.connected = True
                 self.connect_btn.config(text="Disconnect")
-                self.start_btn.config(state=tk.NORMAL)
+                # 延迟2秒后启用开始按钮，确保下位机初始化完成
+                self.root.after(2000, lambda: self.start_btn.config(state=tk.NORMAL))
                 self.conn_status_var.set("Connected")
                 self.conn_status_var.trace_add("write", lambda *args: self.update_status_color())
                 self.log_message(f"Connected to {self.port_var.get()} at {self.baud_var.get()} baud")
@@ -150,7 +163,6 @@ class CSIReceiverUI:
                 self.running = True
                 self.receive_thread = threading.Thread(target=self.receive_data, daemon=True)
                 self.receive_thread.start()
-
             except Exception as e:
                 messagebox.showerror("Connection Error", f"Failed to connect: {str(e)}")
                 self.log_message(f"Connection error: {str(e)}")
@@ -204,9 +216,27 @@ class CSIReceiverUI:
                 checksum ^= b
             cmd_packet[3] = checksum
 
-            # Send command
-            self.serial_port.write(bytearray(cmd_packet))
-            self.log_message("Sent start capture command")
+            # Send string command with retry
+            command = "star\n"
+            max_retries = 3
+            retry_count = 0
+            while retry_count < max_retries:
+                try:
+                    self.serial_port.write(command.encode('utf-8'))
+                    self.serial_port.flush()
+                    self.log_message(f"Sent start command (attempt {retry_count+1}): {command.strip()}")
+                    # Wait for acknowledgment
+                    time.sleep(0.5)
+                    if self.system_state == STATE_CAPTURING:
+                        break
+                    retry_count += 1
+                except Exception as e:
+                    self.log_message(f"Failed to send command: {str(e)}")
+                    retry_count += 1
+                    time.sleep(0.5)
+            if retry_count >= max_retries and self.system_state != STATE_CAPTURING:
+                self.log_message("Failed to get acknowledgment from device after multiple attempts")
+                messagebox.showerror("Communication Error", "No response from device. Check connection and try again.")
             self.start_btn.config(state=tk.DISABLED)
             self.stop_btn.config(state=tk.NORMAL)
 
@@ -228,30 +258,39 @@ class CSIReceiverUI:
             return
 
         try:
-            # Create command packet
-            cmd_packet = [
-                PROTOCOL_START,
-                PROTOCOL_VERSION,
-                CMD_STOP_CAPTURE,
-                0x00,  # Placeholder for checksum
-                PROTOCOL_END
-            ]
-
-            # Calculate checksum
-            checksum = 0
-            for b in cmd_packet[1:-2]:  # Skip start and end bytes
-                checksum ^= b
-            cmd_packet[3] = checksum
-
-            # Send command
-            self.serial_port.write(bytearray(cmd_packet))
-            self.log_message("Sent stop capture command")
+            # Send string stop command
+            command = "stop\n"
+            max_retries = 3
+            retry_count = 0
+            while retry_count < max_retries:
+                try:
+                    self.serial_port.write(command.encode('utf-8'))
+                    self.serial_port.flush()
+                    self.log_message(f"Sent stop command (attempt {retry_count+1}): {command.strip()}")
+                    # Wait for acknowledgment
+                    time.sleep(0.5)
+                    if self.system_state == STATE_STOPPED:
+                        break
+                    retry_count += 1
+                except Exception as e:
+                    self.log_message(f"Failed to send command: {str(e)}")
+                    retry_count += 1
+                    time.sleep(0.5)
+            if retry_count >= max_retries and self.system_state != STATE_STOPPED:
+                self.log_message("Failed to get acknowledgment from device after multiple attempts")
+                messagebox.showerror("Communication Error", "No response from device. Check connection and try again.")
             self.start_btn.config(state=tk.NORMAL)
             self.stop_btn.config(state=tk.DISABLED)
 
             # Close CSV file
             if self.csv_file:
+                if self.csv_buffer:
+                    self.csv_writer.writerows(self.csv_buffer)
+                    self.csv_file.flush()
                 self.csv_file.close()
+            # Wait for processing thread to finish
+            if self.processing_thread:
+                self.processing_thread.join(timeout=1.0)
                 self.csv_file = None
                 self.csv_writer = None
 
@@ -269,24 +308,57 @@ class CSIReceiverUI:
             messagebox.showwarning("No File", "No active capture file")
 
     def receive_data(self):
-        """Thread to receive data from serial port"""
-        protocol_buffer = bytearray()
-
+        """Thread to receive line-based data from serial port"""
         while self.running:
             if self.serial_port and self.serial_port.in_waiting > 0:
-                byte = self.serial_port.read(1)
-                if byte:
-                    protocol_buffer.append(byte[0])
-
-                    # Check if we have a complete packet
-                    if len(protocol_buffer) > 2 and protocol_buffer[-1] == PROTOCOL_END:
-                        # Process the packet
-                        self.process_packet(protocol_buffer)
-                        protocol_buffer.clear()
-
+                try:
+                    # Read line with timeout
+                    line = self.serial_port.readline().decode('utf-8', errors='ignore').strip()
+                    if line:
+                        self.log_message(f"Received: {line}")
+                        # Process ACK responses
+                        if line.startswith("ACK:start"):
+                            self.system_state = STATE_CAPTURING
+                            self.capture_state_var.set("Capturing...")
+                            self.log_message("Received start acknowledgment from device")
+                        elif line.startswith("ACK:stop"):
+                            self.system_state = STATE_STOPPED
+                            self.capture_state_var.set("Stopped")
+                            self.log_message("Received stop acknowledgment from device")
+                        elif line.startswith("ACK:unknown"):
+                            self.log_message("Device received unknown command")
+                        elif line.startswith("CSI_DATA:"):
+                            # Process CSI data line
+                            self.process_csi_data(line)
+                        else:
+                            # Log other messages
+                            self.log_message(f"Device message: {line}")
+                except Exception as e:
+                    self.log_message(f"Error reading serial data: {str(e)}")
             time.sleep(0.001)
 
     def process_packet(self, packet):
+        try:
+            self.data_queue.put(packet, block=False, timeout=0.1)
+        except queue.Full:
+            self.log_message("Data queue is full, dropping packet")
+
+    def process_queue(self):
+        while self.running:
+            if not self.data_queue.empty():
+                try:
+                    packet = self.data_queue.get(timeout=0.1)
+                except queue.Empty:
+                    continue
+                try:
+                    self._process_packet(packet)
+                except Exception as e:
+                    self.log_message(f"Error processing packet: {str(e)}")
+                self.data_queue.task_done()
+            else:
+                time.sleep(0.001)
+
+    def _process_packet(self, packet):
         """Process received protocol packet"""
         if len(packet) < 5 or packet[0] != PROTOCOL_START or packet[-1] != PROTOCOL_END:
             self.log_message(f"Invalid packet format: {packet}")
@@ -312,6 +384,11 @@ class CSIReceiverUI:
             if ack_cmd == CMD_START_CAPTURE:
                 self.log_message("Received acknowledgment for start command")
                 self.capture_state_var.set("Capturing...")
+                self.system_state = STATE_CAPTURING
+            elif ack_cmd == CMD_STOP_CAPTURE:
+                self.log_message("Received acknowledgment for stop command")
+                self.capture_state_var.set("Stopped")
+                self.system_state = STATE_STOPPED
             elif ack_cmd == CMD_STOP_CAPTURE:
                 self.log_message("Received acknowledgment for stop command")
                 self.capture_state_var.set("Stopped")
@@ -321,7 +398,7 @@ class CSIReceiverUI:
                 data_count = (packet[4] << 24) | (packet[5] << 16) | (packet[6] << 8) | packet[7]
                 self.system_state = state
                 self.data_count = data_count
-                self.data_count_var.set(f"{data_count} frames")
+                self.root.after(0, lambda: self.data_count_var.set(f"{data_count} frames"))
 
                 # Update capture state
                 if state == STATE_WAITING_FOR_START:
@@ -336,8 +413,14 @@ class CSIReceiverUI:
                 try:
                     # Extract CSV data from packet
                     csv_data = bytes(packet[4:-2]).decode('utf-8')
-                    self.csv_writer.writerow(csv_data.split(','))
-                    self.log_message(f"Received CSI data frame {self.data_count}")
+                    self.csv_buffer.append(csv_data.split(','))
+                    if len(self.csv_buffer) >= self.buffer_size:
+                        self.csv_writer.writerows(self.csv_buffer)
+                        self.csv_buffer = []
+                        self.csv_file.flush()
+                        time.sleep(0.001)
+                    if self.data_count % 100 == 0:  # 每100帧记录一次日志
+                         self.root.after(0, lambda: self.log_message(f"Received CSI data frame {self.data_count}"))
                 except Exception as e:
                     self.log_message(f"Error processing CSI data: {str(e)}")
 

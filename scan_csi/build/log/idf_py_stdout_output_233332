@@ -1,0 +1,17 @@
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D E:\other\pyproject\WIFI-SCI-Indoor-Positioning-localdevice\esp-csi\examples\get-started\scan_csi\build\bootloader\esp-idf\esptool_py && D:\Espressif\python_env\idf5.2_py3.12_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.2.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/bootloader/bootloader.bin"
+Bootloader binary size 0x56d0 bytes. 0x2930 bytes (32%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+[5/9] Linking C static library esp-idf\main\libmain.a
+[6/9] Generating ld/sections.ld
+[7/9] Linking CXX executable scan_csi.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.9.0
+Creating esp32c6 image...
+Merged 1 ELF section
+Successfully created esp32c6 image.
+Generated E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/scan_csi.bin
+[9/9] C:\Windows\system32\cmd.exe /C "cd /D E:\other\pyproject\WIFI-SCI-Indoor-Positioning-localdevice\esp-csi\examples\get-started\scan_csi\build\esp-idf\esptool_py && D:\Espressif\python_env\idf5.2_py3.12_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.2.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/partition_table/partition-table.bin E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/scan_csi/build/scan_csi.bin"
+scan_csi.bin binary size 0xc9d80 bytes. Smallest app partition is 0x100000 bytes. 0x36280 bytes (21%) free.

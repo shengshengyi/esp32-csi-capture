@@ -1,0 +1,1848 @@
+[0;32mI (172) esp_image: segment 3: paddr=000c0648 vaddr=408058ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x1e (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40805524
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (23) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (25) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (26) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (26) boot: Enabling RNG early entropy source...[0m
+[0;32mI (27) boot: Partition Table:[0m
+[0;32mI (27) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (28) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (29) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (29) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (30) boot: End of partition table[0m
+[0;32mI (31) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (53) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (59) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (172) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (188) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (198) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (198) boot: Disabling RNG early entropy source...[0m
+[0;32mI (199) cpu_start: Unicore app[0m
+[0;33mW (208) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (209) cpu_start: Pro cpu start user code[0m
+[0;32mI (209) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (209) cpu_start: Application information:[0m
+[0;32mI (210) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (210) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (211) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (212) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (212) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (213) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (213) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (214) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (215) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (215) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (216) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (217) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (219) spi_flash: detected chip: generic[0m
+[0;32mI (219) spi_flash: flash io: dio[0m
+[0;33mW (219) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (221) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (222) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (222) coexist: coex firmware version: 994b23e[0m
+[0;32mI (223) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (224) main_task: Started on CPU0[0m
+[0;32mI (224) main_task: Calling app_main()[0m
+[0;32mI (230) example_connect: Start example_connect.[0m
+[0;32mI (231) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (231) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (233) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (236) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (236) wifi:wifi certification version: v7.0[0m
+[0;32mI (236) wifi:config NVS flash: enabled[0m
+[0;32mI (236) wifi:config nano formating: disabled[0m
+[0;32mI (236) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (237) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (238) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (238) wifi:Init management short buffer num: 32[0m
+[0;32mI (239) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (239) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (240) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (240) wifi:Init static rx buffer num: 10[0m
+[0;32mI (241) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (242) wifi_init: tcpip mbox: 32[0m
+[0;32mI (242) wifi_init: udp mbox: 6[0m
+[0;32mI (242) wifi_init: tcp mbox: 6[0m
+[0;32mI (242) wifi_init: tcp tx win: 5760[0m
+[0;32mI (243) wifi_init: tcp rx win: 5760[0m
+[0;32mI (244) wifi_init: tcp mss: 1440[0m
+[0;32mI (244) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (245) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (246) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (336) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (337) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (337) wifi:(agc)0x600a7128:0xd219e9f0, min.avgNF:0xce->0xd2(dB), RCalCount:0x19e, min.RRssi:0x9f0(-97.00)[0m
+[0;33mW (339) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (339) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (339) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (340) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (340) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (340) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (341) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (341) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (342) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (343) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (344) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (345) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (345) wifi:enable tsf[0m
+[0;32mI (346) example_connect: Connecting to CON-Office...[0m
+[0;33mW (347) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (348) example_connect: Waiting for IP(s)[0m
+[0;32mI (964) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (965) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (965) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (966) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (967) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (968) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (969) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (970) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (971) wifi:(opr)bss color disabled:1[0m
+[0;32mI (971) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (973) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (974) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (3025) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (3026) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (3027) wifi:state: init -> auth (b0)[0m
+[0;32mI (3030) wifi:state: auth -> assoc (0)[0m
+[0;32mI (3053) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (3053) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (3054) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (3054) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (3055) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (3056) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (3057) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (3058) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (3059) wifi:(opr)bss color disabled:1[0m
+[0;32mI (3060) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xffff[0m
+[0;32mI (3061) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (3062) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (3063) wifi:state: assoc -> run (10)[0m
+[0;32mI (3063) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)[0m
+[0;32mI (3064) wifi:(trc)phytype:CBW20-SGI, snr:9, maxRate:172, highestRateIdx:0[0m
+[0;32mI (3065) wifi:(trc)rate(L-MCS0, schedIdx:8), ampdu(rate:L-MCS0, schedIdx(8, stop:8)), snr:9, ampduState:wait operational[0m
+[0;32mI (3067) wifi:ifidx:0, rssi:-88, nf:-97, phytype(0x3, CBW20-SGI), phymode(0x5, 11ax), max_rate:1720, he:1[0m
+[0;32mI (3068) wifi:max ampdu length exponent:3(65535 bytes), mmss:6(8 us)[0m
+[0;32mI (3160) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1[0m
+[0;32mI (3160) wifi:connected with CON-Office, aid = 2, channel 6, BW20, bssid = 18:c0:09:f3:3d:a9[0m
+[0;32mI (3161) wifi:security: WPA2-PSK, phy:11ax, rssi:-88, cipher(pairwise:0x3, group:0x3), pmf:0, [0m
+[0;32mI (3162) wifi:pm start, type: 1, twt_start:0[0m
+
+[0;32mI (3162) wifi:pm start, type:1, aid:0x2, trans-BSSID:18:c0:09:f3:3d:a9, BSSID[5]:0xa9, mbssid(max-indicator:0, index:0), he:1[0m
+[0;32mI (3164) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3165) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000[0m
+[0;32mI (3250) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3251) wifi:(opr)bss color disabled:1[0m
+[0;32mI (3251) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (3252) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (3253) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (4230) example_connect: Got IPv6 event: Interface "example_netif_sta" address: fe80:0000:0000:0000:9aa3:16ff:fe85:80b8, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (36667) esp_netif_handlers: example_netif_sta ip: 10.100.22.86, mask: 255.255.255.0, gw: 10.100.22.254[0m
+[0;32mI (36668) example_connect: Got IPv4 event: Interface "example_netif_sta" address: 10.100.22.86[0m
+[0;32mI (36669) example_common: Connected to example_netif_sta[0m
+[0;32mI (36669) example_common: - IPv4 address: 10.100.22.86,[0m
+[0;32mI (36670) example_common: - IPv6 address: fe80:0000:0000:0000:9aa3:16ff:fe85:80b8, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (36672) csi_recv_router: got ip:10.100.22.86, gw: 10.100.22.254[0m
+[0;32mI (36674) main_task: Returned from app_main()[0m
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (27) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (29) boot: chip revision: v0.2[0m
+[0;32mI (29) boot: efuse block revision: v0.3[0m
+[0;32mI (30) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (31) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (31) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (32) boot: Enabling RNG early entropy source...[0m
+[0;32mI (33) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (35) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (36) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (38) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (39) boot: End of partition table[0m
+[0;32mI (40) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (82) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (94) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (317) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (349) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (368) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (369) boot: Disabling RNG early entropy source...[0m
+[0;32mI (370) cpu_start: Unicore app[0m
+[0;33mW (379) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (380) cpu_start: Pro cpu start user code[0m
+[0;32mI (381) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (381) cpu_start: Application information:[0m
+[0;32mI (381) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (382) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (382) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (383) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (384) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (384) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (385) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (385) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (386) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (387) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (388) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (389) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (390) spi_flash: detected chip: generic[0m
+[0;32mI (390) spi_flash: flash io: dio[0m
+[0;33mW (391) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (392) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (393) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (394) coexist: coex firmware version: 994b23e[0m
+[0;32mI (395) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (395) main_task: Started on CPU0[0m
+[0;32mI (395) main_task: Calling app_main()[0m
+[0;32mI (401) example_connect: Start example_connect.[0m
+[0;32mI (402) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (402) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (404) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (407) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (407) wifi:wifi certification version: v7.0[0m
+[0;32mI (407) wifi:config NVS flash: enabled[0m
+[0;32mI (407) wifi:config nano formating: disabled[0m
+[0;32mI (407) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (408) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (409) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (409) wifi:Init management short buffer num: 32[0m
+[0;32mI (410) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (410) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (411) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (411) wifi:Init static rx buffer num: 10[0m
+[0;32mI (412) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (413) wifi_init: tcpip mbox: 32[0m
+[0;32mI (413) wifi_init: udp mbox: 6[0m
+[0;32mI (413) wifi_init: tcp mbox: 6[0m
+[0;32mI (413) wifi_init: tcp tx win: 5760[0m
+[0;32mI (414) wifi_init: tcp rx win: 5760[0m
+[0;32mI (415) wifi_init: tcp mss: 1440[0m
+[0;32mI (415) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (416) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (417) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (508) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (508) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (509) wifi:(agc)0x600a7128:0xd211f800, min.avgNF:0xce->0xd2(dB), RCalCount:0x11e, min.RRssi:0x800(-128.00)[0m
+[0;33mW (510) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (510) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (511) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (511) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (511) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (512) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (512) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (513) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (513) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (513) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (514) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (514) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (515) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (516) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (516) wifi:enable tsf[0m
+[0;32mI (518) example_connect: Connecting to CON-Office...[0m
+[0;33mW (518) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (520) example_connect: Waiting for IP(s)[0m
+[0;32mI (2924) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5328) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7732) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10137) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12541) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14945) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14952) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (14952) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (14953) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (14953) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (14954) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (14956) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (14956) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (14958) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (14958) wifi:(opr)bss color disabled:1[0m
+[0;32mI (14959) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (14960) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (14962) wifi:(opr)len:7, BSS Color:10, disabled:1, Partial BSS Color:0[0m
+[0;32mI (17623) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (17623) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (17624) wifi:state: init -> auth (b0)[0m
+[0;32mI (17637) wifi:state: auth -> assoc (0)[0m
+[0;32mI (18638) wifi:state: assoc -> init (400)[0m
+[0;32mI (18639) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (18639) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (18640) wifi:(itwt)itwt_stop_process![0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x42009464
+file: "./main/app_main.c" line 245
+func: app_main
+expression: example_connect()
+
+abort() was called at PC 0x4080715b on core 0
+Core  0 register dump:
+MEPC    : 0x408004e4  RA      : 0x40807166  SP      : 0x40822f30  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x40822f6c  S1      : 0x40822f6c  A0      : 0x40822f6c  A1      : 0x40822f4e  
+A2      : 0x00000000  A3      : 0x40822f99  A4      : 0x00000001  A5      : 0x40820000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x40822f50  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822f30: 0x00000000 0x00000000 0x40822f6c 0x4080e01e 0x00000000 0x00000000 0x00000000 0x00000030
+40822f50: 0x30383034 0x62353137 0x4209a000 0x40819f88 0x40822f50 0x40819fa4 0x40822f4c 0x726f6261
+40822f70: 0x20292874 0x20736177 0x6c6c6163 0x61206465 0x43502074 0x34783020 0x37303830 0x20623531
+40822f90: 0x63206e6f 0x2065726f 0x00000030 0x420a0000 0x00000000 0x00000000 0x4209a000 0x4080715e
+40822fb0: 0x408237f0 0x00000010 0x4209a000 0x42009468 0x40823a04 0x00000010 0x00000010 0x00000000
+40822fd0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4082303c
+40822ff0: 0x42099b30 0x42099ab0 0x00000003 0x4080c448 0x00000000 0x00000000 0x00000000 0x4082303c
+40823010: 0x40823a04 0x40823a04 0x00000001 0x00000000 0x00000000 0x00000000 0x4209a000 0x4208fcb6
+40823030: 0x00000000 0x00080000 0x40820584 0x0000018b 0x42099ab0 0x0000018b 0x4209a000 0x4208fcba
+40823050: 0x00000000 0x00007530 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823070: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823090: 0xa5a5a5a5 0x00000150 0x40822e10 0x00000009 0x4081adec 0x4081adec 0x40823098 0x4081ade4
+408230b0: 0x00000018 0x408315e4 0x408315e4 0x40823098 0x00000000 0x00000001 0x40822094 0x6e69616d
+408230d0: 0x00000000 0x00000000 0x00000000 0x40823090 0x00000001 0x00000000 0x40827124 0x42000126
+408230f0: 0x00000000 0x40820960 0x408209c8 0x40820a30 0x00000000 0x00000000 0x00000001 0x00000000
+40823110: 0x00000000 0x00000000 0x4200603c 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823130: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823150: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823170: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823190: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231b0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231d0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000600 0xa5a5a5a5
+408231f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823210: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823230: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823250: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823270: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823290: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232b0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232d0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823310: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (344) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (374) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (380) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (390) main_task: Started on CPU0[0m
+[0;32mI (390) main_task: Calling app_main()[0m
+[0;32mI (396) example_connect: Start example_connect.[0m
+[0;32mI (397) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (397) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (399) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (402) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (402) wifi:wifi certification version: v7.0[0m
+[0;32mI (402) wifi:config NVS flash: enabled[0m
+[0;32mI (402) wifi:config nano formating: disabled[0m
+[0;32mI (402) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (405) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (405) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (406) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (406) wifi:Init static rx buffer num: 10[0m
+[0;32mI (407) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (408) wifi_init: tcpip mbox: 32[0m
+[0;32mI (408) wifi_init: udp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp tx win: 5760[0m
+[0;32mI (409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (410) wifi_init: tcp mss: 1440[0m
+[0;32mI (410) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (412) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (502) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:(agc)0x600a7128:0xd20fb800, min.avgNF:0xce->0xd2(dB), RCalCount:0xfa, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (509) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (512) example_connect: Connecting to CON-Office...[0m
+[0;33mW (513) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2918) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5323) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10131) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12536) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14940) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17344) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17345) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x40820000 0x00000000 0x4209b000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007d
+40822de0: 0x00000000 0x00000000 0x00000000 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000186
+40823040: 0x42099ab0 0x00000186 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (344) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (380) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (390) main_task: Started on CPU0[0m
+[0;32mI (390) main_task: Calling app_main()[0m
+[0;32mI (396) example_connect: Start example_connect.[0m
+[0;32mI (397) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (397) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (399) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (402) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (402) wifi:wifi certification version: v7.0[0m
+[0;32mI (402) wifi:config NVS flash: enabled[0m
+[0;32mI (402) wifi:config nano formating: disabled[0m
+[0;32mI (402) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (405) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (405) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (406) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (406) wifi:Init static rx buffer num: 10[0m
+[0;32mI (407) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (408) wifi_init: tcpip mbox: 32[0m
+[0;32mI (408) wifi_init: udp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp tx win: 5760[0m
+[0;32mI (409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (410) wifi_init: tcp mss: 1440[0m
+[0;32mI (410) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (412) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (503) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:(agc)0x600a7128:0xd20f9800, min.avgNF:0xce->0xd2(dB), RCalCount:0xf9, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (510) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (512) wifi:enable tsf[0m
+[0;32mI (513) example_connect: Connecting to CON-Office...[0m
+[0;33mW (514) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2919) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5323) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10132) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12536) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14940) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17345) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17345) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x00000000 0x00000000 0x40820000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007d
+40822de0: 0x00000000 0x40880000 0x408316e8 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000186
+40823040: 0x42099ab0 0x00000186 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (313) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (381) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (391) main_task: Started on CPU0[0m
+[0;32mI (391) main_task: Calling app_main()[0m
+[0;32mI (397) example_connect: Start example_connect.[0m
+[0;32mI (398) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (398) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (400) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formating: disabled[0m
+[0;32mI (403) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (405) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (405) wifi:Init management short buffer num: 32[0m
+[0;32mI (406) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (406) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (407) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (407) wifi:Init static rx buffer num: 10[0m
+[0;32mI (408) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (409) wifi_init: tcpip mbox: 32[0m
+[0;32mI (409) wifi_init: udp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp tx win: 5760[0m
+[0;32mI (410) wifi_init: tcp rx win: 5760[0m
+[0;32mI (411) wifi_init: tcp mss: 1440[0m
+[0;32mI (411) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (412) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (413) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (503) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:(agc)0x600a7128:0xd2107800, min.avgNF:0xce->0xd2(dB), RCalCount:0x107, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (510) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (513) example_connect: Connecting to CON-Office...[0m
+[0;33mW (514) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2919) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5323) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10132) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12536) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14940) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17345) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17345) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x00000000 0x00000000 0x40820000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007c
+40822de0: 0x00000000 0x40880000 0x408316e8 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000187
+40823040: 0x42099ab0 0x00000187 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (313) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (381) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (391) main_task: Started on CPU0[0m
+[0;32mI (391) main_task: Calling app_main()[0m
+[0;32mI (397) example_connect: Start example_connect.[0m
+[0;32mI (398) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (398) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (400) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formating: disabled[0m
+[0;32mI (403) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (405) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (405) wifi:Init management short buffer num: 32[0m
+[0;32mI (406) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (406) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (407) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (407) wifi:Init static rx buffer num: 10[0m
+[0;32mI (408) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (409) wifi_init: tcpip mbox: 32[0m
+[0;32mI (409) wifi_init: udp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp tx win: 5760[0m
+[0;32mI (410) wifi_init: tcp rx win: 5760[0m
+[0;32mI (411) wifi_init: tcp mss: 1440[0m
+[0;32mI (411) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (412) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (413) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (503) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:(agc)0x600a7128:0xd20fa800, min.avgNF:0xce->0xd2(dB), RCalCount:0xfa, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (510) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (510) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (512) wifi:enable tsf[0m
+[0;32mI (513) example_connect: Connecting to CON-Office...[0m
+[0;33mW (514) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2919) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5323) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7728) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10132) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10736) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (10736) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (10737) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (10737) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (10738) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (10740) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (10740) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (10742) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (10742) wifi:(opr)bss color disabled:1[0m
+[0;32mI (10743) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (10744) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (10746) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (12810) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (12810) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (12811) wifi:state: init -> auth (b0)[0m
+[0;32mI (12841) wifi:state: auth -> assoc (0)[0m
+[0;32mI (13842) wifi:state: assoc -> init (400)[0m
+[0;32mI (13842) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (13843) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (16248) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (18652) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (18653) wifi:(itwt)itwt_stop_process![0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x42009464
+file: "./main/app_main.c" line 245
+func: app_main
+expression: example_connect()
+
+abort() was called at PC 0x4080715b on core 0
+Core  0 register dump:
+MEPC    : 0x408004e4  RA      : 0x40807166  SP      : 0x40822f30  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x40822f6c  S1      : 0x40822f6c  A0      : 0x40822f6c  A1      : 0x40822f4e  
+A2      : 0x00000000  A3      : 0x40822f99  A4      : 0x00000001  A5      : 0x40820000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x40822f50  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822f30: 0x00000000 0x00000000 0x40822f6c 0x4080e01e 0x00000000 0x00000000 0x00000000 0x00000030
+40822f50: 0x30383034 0x62353137 0x4209a000 0x40819f88 0x40822f50 0x40819fa4 0x40822f4c 0x726f6261
+40822f70: 0x20292874 0x20736177 0x6c6c6163 0x61206465 0x43502074 0x34783020 0x37303830 0x20623531
+40822f90: 0x63206e6f 0x2065726f 0x00000030 0x420a0000 0x00000000 0x00000000 0x4209a000 0x4080715e
+40822fb0: 0x408237f0 0x00000010 0x4209a000 0x42009468 0x40823a04 0x00000010 0x00000010 0x00000000
+40822fd0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4082303c
+40822ff0: 0x42099b30 0x42099ab0 0x00000003 0x4080c448 0x00000000 0x00000000 0x00000000 0x4082303c
+40823010: 0x40823a04 0x40823a04 0x00000001 0x00000000 0x00000000 0x00000000 0x4209a000 0x4208fcb6
+40823030: 0x00000000 0x00080000 0x40820584 0x00000187 0x42099ab0 0x00000187 0x4209a000 0x4208fcba
+40823050: 0x00000000 0x00007530 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823070: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823090: 0xa5a5a5a5 0x00000150 0x40822e10 0x00000009 0x4081adec 0x4081adec 0x40823098 0x4081ade4
+408230b0: 0x00000018 0x408315e4 0x408315e4 0x40823098 0x00000000 0x00000001 0x40822094 0x6e69616d
+408230d0: 0x00000000 0x00000000 0x00000000 0x40823090 0x00000001 0x00000000 0x40827124 0x42000126
+408230f0: 0x00000000 0x40820960 0x408209c8 0x40820a30 0x00000000 0x00000000 0x00000001 0x00000000
+40823110: 0x00000000 0x00000000 0x4200603c 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823130: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823150: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823170: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823190: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231b0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231d0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000600 0xa5a5a5a5
+408231f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823210: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823230: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823250: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823270: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823290: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232b0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232d0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823310: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (344) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (374) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (380) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (390) main_task: Started on CPU0[0m
+[0;32mI (390) main_task: Calling app_main()[0m
+[0;32mI (396) example_connect: Start example_connect.[0m
+[0;32mI (397) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (397) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (399) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (402) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (402) wifi:wifi certification version: v7.0[0m
+[0;32mI (402) wifi:config NVS flash: enabled[0m
+[0;32mI (402) wifi:config nano formating: disabled[0m
+[0;32mI (402) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (405) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (405) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (406) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (406) wifi:Init static rx buffer num: 10[0m
+[0;32mI (407) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (408) wifi_init: tcpip mbox: 32[0m
+[0;32mI (408) wifi_init: udp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp tx win: 5760[0m
+[0;32mI (409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (410) wifi_init: tcp mss: 1440[0m
+[0;32mI (410) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (412) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (502) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:(agc)0x600a7128:0xd211d800, min.avgNF:0xce->0xd2(dB), RCalCount:0x11d, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (510) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (513) example_connect: Connecting to CON-Office...[0m
+[0;33mW (513) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2918) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5323) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10131) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12536) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14940) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17344) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17345) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x00000000 0x00000000 0x40820000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007d
+40822de0: 0x00000000 0x40880000 0x408316e8 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000186
+40823040: 0x42099ab0 0x00000186 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (313) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (376) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (381) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (391) main_task: Started on CPU0[0m
+[0;32mI (391) main_task: Calling app_main()[0m
+[0;32mI (397) example_connect: Start example_connect.[0m
+[0;32mI (398) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (398) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (400) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formating: disabled[0m
+[0;32mI (403) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (405) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (405) wifi:Init management short buffer num: 32[0m
+[0;32mI (406) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (406) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (407) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (407) wifi:Init static rx buffer num: 10[0m
+[0;32mI (408) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (409) wifi_init: tcpip mbox: 32[0m
+[0;32mI (409) wifi_init: udp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp tx win: 5760[0m
+[0;32mI (410) wifi_init: tcp rx win: 5760[0m
+[0;32mI (411) wifi_init: tcp mss: 1440[0m
+[0;32mI (411) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (412) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (413) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (504) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (505) wifi:(agc)0x600a7128:0xd2121800, min.avgNF:0xce->0xd2(dB), RCalCount:0x120, min.RRssi:0x800(-128.00)[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (510) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (510) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (511) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (512) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (512) wifi:enable tsf[0m
+[0;32mI (514) example_connect: Connecting to CON-Office...[0m
+[0;33mW (514) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (516) example_connect: Waiting for IP(s)[0m
+[0;32mI (2919) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5324) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7728) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10133) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12537) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14941) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17345) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17346) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x00000000 0x00000000 0x40820000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007d
+40822de0: 0x00000000 0x40880000 0x408316e8 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000187
+40823040: 0x42099ab0 0x00000187 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (344) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (374) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (380) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (390) main_task: Started on CPU0[0m
+[0;32mI (390) main_task: Calling app_main()[0m
+[0;32mI (396) example_connect: Start example_connect.[0m
+[0;32mI (397) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (397) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (399) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (402) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (402) wifi:wifi certification version: v7.0[0m
+[0;32mI (402) wifi:config NVS flash: enabled[0m
+[0;32mI (402) wifi:config nano formating: disabled[0m
+[0;32mI (402) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (405) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (405) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (406) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (406) wifi:Init static rx buffer num: 10[0m
+[0;32mI (407) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (408) wifi_init: tcpip mbox: 32[0m
+[0;32mI (408) wifi_init: udp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp tx win: 5760[0m
+[0;32mI (409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (410) wifi_init: tcp mss: 1440[0m
+[0;32mI (410) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (412) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (502) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:(agc)0x600a7128:0xd212c800, min.avgNF:0xce->0xd2(dB), RCalCount:0x12c, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (509) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (512) example_connect: Connecting to CON-Office...[0m
+[0;33mW (513) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (514) example_connect: Waiting for IP(s)[0m
+[0;32mI (2918) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5322) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10131) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12535) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (13154) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (13154) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (13155) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (13155) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (13156) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (13157) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (13158) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (13159) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (13160) wifi:(opr)bss color disabled:1[0m
+[0;32mI (13161) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (13162) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (13163) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (15213) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (15214) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (15214) wifi:state: init -> auth (b0)[0m
+[0;32mI (15221) wifi:state: auth -> assoc (0)[0m
+[0;32mI (16221) wifi:state: assoc -> init (400)[0m
+[0;32mI (16222) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (16222) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (18627) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (18628) wifi:(itwt)itwt_stop_process![0m
+ESP_ERROR_CHECK failed: esp_err_t 0xffffffff (ESP_FAIL) at 0x42009464
+file: "./main/app_main.c" line 245
+func: app_main
+expression: example_connect()
+
+abort() was called at PC 0x4080715b on core 0
+Core  0 register dump:
+MEPC    : 0x408004e4  RA      : 0x40807166  SP      : 0x40822f30  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x40822f6c  S1      : 0x40822f6c  A0      : 0x40822f6c  A1      : 0x40822f4e  
+A2      : 0x00000000  A3      : 0x40822f99  A4      : 0x00000001  A5      : 0x40820000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x40822f50  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822f30: 0x00000000 0x00000000 0x40822f6c 0x4080e01e 0x00000000 0x00000000 0x00000000 0x00000030
+40822f50: 0x30383034 0x62353137 0x4209a000 0x40819f88 0x40822f50 0x40819fa4 0x40822f4c 0x726f6261
+40822f70: 0x20292874 0x20736177 0x6c6c6163 0x61206465 0x43502074 0x34783020 0x37303830 0x20623531
+40822f90: 0x63206e6f 0x2065726f 0x00000030 0x420a0000 0x00000000 0x00000000 0x4209a000 0x4080715e
+40822fb0: 0x408237f0 0x00000010 0x4209a000 0x42009468 0x40823a04 0x00000010 0x00000010 0x00000000
+40822fd0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4082303c
+40822ff0: 0x42099b30 0x42099ab0 0x00000003 0x4080c448 0x00000000 0x00000000 0x00000000 0x4082303c
+40823010: 0x40823a04 0x40823a04 0x00000001 0x00000000 0x00000000 0x00000000 0x4209a000 0x4208fcb6
+40823030: 0x00000000 0x00080000 0x40820584 0x00000186 0x42099ab0 0x00000186 0x4209a000 0x4208fcba
+40823050: 0x00000000 0x00007530 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823070: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823090: 0xa5a5a5a5 0x00000150 0x40822e10 0x00000009 0x4081adec 0x4081adec 0x40823098 0x4081ade4
+408230b0: 0x00000018 0x408315e4 0x408315e4 0x40823098 0x00000000 0x00000001 0x40822094 0x6e69616d
+408230d0: 0x00000000 0x00000000 0x00000000 0x40823090 0x00000001 0x00000000 0x40827124 0x42000126
+408230f0: 0x00000000 0x40820960 0x408209c8 0x40820a30 0x00000000 0x00000000 0x00000001 0x00000000
+40823110: 0x00000000 0x00000000 0x4200603c 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823130: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823150: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823170: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823190: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231b0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231d0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000600 0xa5a5a5a5
+408231f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823210: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823230: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823250: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823270: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823290: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232b0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232d0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+408232f0: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+40823310: 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (344) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (380) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (390) main_task: Started on CPU0[0m
+[0;32mI (390) main_task: Calling app_main()[0m
+[0;32mI (396) example_connect: Start example_connect.[0m
+[0;32mI (397) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (397) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (399) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (402) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (402) wifi:wifi certification version: v7.0[0m
+[0;32mI (402) wifi:config NVS flash: enabled[0m
+[0;32mI (402) wifi:config nano formating: disabled[0m
+[0;32mI (402) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (404) wifi:Init management short buffer num: 32[0m
+[0;32mI (405) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (405) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (406) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (406) wifi:Init static rx buffer num: 10[0m
+[0;32mI (407) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (408) wifi_init: tcpip mbox: 32[0m
+[0;32mI (408) wifi_init: udp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp mbox: 6[0m
+[0;32mI (408) wifi_init: tcp tx win: 5760[0m
+[0;32mI (409) wifi_init: tcp rx win: 5760[0m
+[0;32mI (410) wifi_init: tcp mss: 1440[0m
+[0;32mI (410) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (412) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (502) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (502) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:(agc)0x600a7128:0xd2119800, min.avgNF:0xce->0xd2(dB), RCalCount:0x119, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (509) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (510) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (512) example_connect: Connecting to CON-Office...[0m
+[0;33mW (513) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (514) example_connect: Waiting for IP(s)[0m
+[0;32mI (2918) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5322) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7727) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (10131) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (12535) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (14939) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (17344) example_connect: WiFi Connect failed 7 times, stop reconnect.[0m
+[0;33mW (17344) wifi:(itwt)itwt_stop_process![0m
+Guru Meditation Error: Core  0 panic'ed (Store access fault). Exception was unhandled.
+
+Core  0 register dump:
+MEPC    : 0x40809a72  RA      : 0x40807fa4  SP      : 0x40822dc0  GP      : 0x40817b60  
+TP      : 0x40808a58  T0      : 0x40028192  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x408315b8  S1      : 0x00000001  A0      : 0x408315c8  A1      : 0x4081feac  
+A2      : 0x00000000  A3      : 0x00000020  A4      : 0x00000000  A5      : 0x4081fe94  
+A6      : 0x00000001  A7      : 0x42007742  S2      : 0xffffffff  S3      : 0x00000000  
+S4      : 0x40820000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000007  MTVAL   : 0x00000028  
+MHARTID : 0x00000000  
+
+Stack memory:
+40822dc0: 0x00000000 0x00000000 0x40820000 0xffffffff 0x4209b000 0x00000000 0x00000000 0x0000007c
+40822de0: 0x00000000 0x40880000 0x408316e8 0x420a1944 0x4209b000 0x00000000 0x00000001 0x42009e60
+40822e00: 0x00000801 0x00000007 0x00000000 0x00000000 0x00000000 0x00000000 0x4209a000 0x4200a254
+40822e20: 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e40: 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e60: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822e80: 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x00000081 0x00000000 0x00000000
+40822ea0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822ec0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4080a4f6 0x40822f50 0x40817b60
+40822ee0: 0x40808a58 0x40030dca 0x4081af68 0x2d4e4f43 0x6966664f 0x00006563 0x00000000 0x00000000
+40822f00: 0x00000000 0x00000000 0x00000000 0x244d5559 0x38383823 0x00000040 0x00000000 0x00000000
+40822f20: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f40: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+40822f60: 0x00000081 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822f80: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fa0: 0x4209eb1c 0x00000014 0x00000b00 0x42009734 0x408237f0 0x00000010 0x4209a000 0x42009292
+40822fc0: 0x40823a04 0x00000010 0x00000010 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40822fe0: 0x00000000 0x00000000 0x00000000 0x4082303c 0x42099b30 0x42099ab0 0x00000003 0x4080c448
+40823000: 0x00000000 0x00000000 0x00000000 0x4082303c 0x40823a04 0x40823a04 0x00000001 0x00000000
+40823020: 0x00000000 0x00000000 0x4209a000 0x4208fcb6 0x00000000 0x00080000 0x40820584 0x00000186
+40823040: 0x42099ab0 0x00000186 0x4209a000 0x4208fcba 0x00000000 0x00007530 0x00000001 0x00000000
+40823060: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823080: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x40822d30 0x00000009
+408230a0: 0x4081adec 0x4081adec 0x40823098 0x4081ade4 0x00000018 0x408315e4 0x408315e4 0x40823098
+408230c0: 0x00000000 0x00000001 0x40822094 0x6e69616d 0x00000000 0x00000000 0x00000000 0x40823090
+408230e0: 0x00000001 0x00000000 0x40827124 0x42000126 0x00000000 0x40820960 0x408209c8 0x40820a30
+40823100: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x4200603c 0x00000000
+40823120: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823140: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823160: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+40823180: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+408231a0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+
+
+
+ELF file SHA256: 4e0df469d
+
+Rebooting...
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x7f (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875720,len:0x18ec
+load:0x4086c410,len:0xe60
+load:0x4086e610,len:0x2f2c
+entry 0x4086c41a
+[0;32mI (22) boot: ESP-IDF v5.2.5-dirty 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Aug 28 2025 09:19:42[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (24) boot: efuse block revision: v0.3[0m
+[0;32mI (25) boot.esp32c6: SPI Speed      : 80MHz[0m
+[0;32mI (26) boot.esp32c6: SPI Mode       : DIO[0m
+[0;32mI (27) boot.esp32c6: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (29) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (30) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (31) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (33) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (34) boot: End of partition table[0m
+[0;32mI (35) esp_image: segment 0: paddr=00010020 vaddr=42098020 size=1a738h (108344) map[0m
+[0;32mI (78) esp_image: segment 1: paddr=0002a760 vaddr=40800000 size=058b8h ( 22712) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=90620h (591392) map[0m
+[0;32mI (312) esp_image: segment 3: paddr=000c0648 vaddr=408058b8 size=11aa0h ( 72352) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000d20f0 vaddr=40817360 size=038a4h ( 14500) load[0m
+[0;32mI (363) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (364) boot: Disabling RNG early entropy source...[0m
+[0;32mI (365) cpu_start: Unicore app[0m
+[0;33mW (375) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (375) cpu_start: Pro cpu start user code[0m
+[0;32mI (376) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (376) cpu_start: Application information:[0m
+[0;32mI (376) cpu_start: Project name:     csi_recv_router_local[0m
+[0;32mI (377) cpu_start: App version:      a744893-dirty[0m
+[0;32mI (377) cpu_start: Compile time:     Aug 28 2025 09:28:36[0m
+[0;32mI (378) cpu_start: ELF file SHA256:  4e0df469d...[0m
+[0;32mI (379) cpu_start: ESP-IDF:          v5.2.5-dirty[0m
+[0;32mI (379) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (380) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (381) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (381) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (382) heap_init: At 4081FE80 len 0005C790 (369 KiB): RAM[0m
+[0;32mI (383) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM[0m
+[0;32mI (384) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: generic[0m
+[0;32mI (385) spi_flash: flash io: dio[0m
+[0;33mW (386) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (387) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (388) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (389) coexist: coex firmware version: 994b23e[0m
+[0;32mI (390) coexist: coexist rom version 5b8dcfa[0m
+[0;32mI (391) main_task: Started on CPU0[0m
+[0;32mI (391) main_task: Calling app_main()[0m
+[0;32mI (397) example_connect: Start example_connect.[0m
+[0;32mI (398) pp: pp rom version: 5b8dcfa[0m
+[0;32mI (398) net80211: net80211 rom version: 5b8dcfa[0m
+[0;32mI (400) wifi:wifi driver task: 40828b54, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 01d22db[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formating: disabled[0m
+[0;32mI (403) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 128[0m
+[0;32mI (405) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (405) wifi:Init management short buffer num: 32[0m
+[0;32mI (406) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (406) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (407) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (407) wifi:Init static rx buffer num: 10[0m
+[0;32mI (408) wifi:Init dynamic rx buffer num: 128[0m
+[0;32mI (409) wifi_init: tcpip mbox: 32[0m
+[0;32mI (409) wifi_init: udp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp mbox: 6[0m
+[0;32mI (409) wifi_init: tcp tx win: 5760[0m
+[0;32mI (410) wifi_init: tcp rx win: 5760[0m
+[0;32mI (411) wifi_init: tcp mss: 1440[0m
+[0;32mI (411) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (412) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (413) phy_init: phy_version 320,348a293,Sep  3 2024,16:33:12[0m
+[0;33mW (503) wifi:ACK_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (503) wifi:CTS_TAB0   :0x   90a0b, QAM16:0x9 (24Mbps), QPSK:0xa (12Mbps), BPSK:0xb (6Mbps)[0m
+[0;33mW (504) wifi:(agc)0x600a7128:0xd20fa800, min.avgNF:0xce->0xd2(dB), RCalCount:0xf9, min.RRssi:0x800(-128.00)[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS0:19[0m
+[0;33mW (505) wifi:(TB)WDEV_PWR_TB_MCS1:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS2:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS3:19[0m
+[0;33mW (506) wifi:(TB)WDEV_PWR_TB_MCS4:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS5:19[0m
+[0;33mW (507) wifi:(TB)WDEV_PWR_TB_MCS6:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS7:18[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS8:17[0m
+[0;33mW (508) wifi:(TB)WDEV_PWR_TB_MCS9:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS10:15[0m
+[0;33mW (509) wifi:(TB)WDEV_PWR_TB_MCS11:15[0m
+[0;32mI (510) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).[0m
+
+[0;32mI (511) wifi:mode : sta (98:a3:16:85:80:b8)[0m
+[0;32mI (511) wifi:enable tsf[0m
+[0;32mI (513) example_connect: Connecting to CON-Office...[0m
+[0;33mW (513) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (515) example_connect: Waiting for IP(s)[0m
+[0;32mI (2918) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (3617) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)[0m
+[0;32mI (3617) wifi:(mac)omc_ul_mu_data_disable_rx:0[0m
+[0;32mI (3618) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0[0m
+[0;32mI (3618) wifi:(phy)dcm tx(constellation:1, nss:0), dcm rx(constellation:1, nss:0)[0m
+[0;32mI (3619) wifi:(phy)rx_mcs_map:0xfffa, tx_mcs_map:0xfffa, stbc_tx:1, bfmer(su:0, mu:0), ldpc:1, max_rate:172[0m
+[0;32mI (3621) wifi:(phy)nsts:2, ru_index_bitmap:0xf(242:1, 484:1, 996:1, 2*996:1)[0m
+[0;32mI (3621) wifi:(phy)threshold_bits:48, nsts_num:2, ru_num:4, he_cap->len:29, ppe_threshold_len:7(6,11,4)[0m
+[0;32mI (3622) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2[0m
+[0;32mI (3623) wifi:(opr)bss color disabled:1[0m
+[0;32mI (3624) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc[0m
+[0;32mI (3625) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0[0m
+[0;32mI (3626) wifi:(opr)len:7, BSS Color:22, disabled:1, Partial BSS Color:0[0m
+[0;32mI (5596) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (5597) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3[0m
+[0;32mI (5598) wifi:state: init -> auth (b0)[0m
+[0;32mI (5605) wifi:state: auth -> assoc (0)[0m
+[0;32mI (6606) wifi:state: assoc -> init (400)[0m
+[0;32mI (6606) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (6607) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (9012) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (11416) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (13820) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (16225) example_connect: Wi-Fi disconnected, trying to reconnect...[0m

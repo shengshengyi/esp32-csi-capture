@@ -1,0 +1,74 @@
+[1/5] C:\Windows\system32\cmd.exe /C "cd /D E:\other\pyproject\WIFI-SCI-Indoor-Positioning-localdevice\esp-csi\examples\get-started\csi_recv_router_local\build\esp-idf\esptool_py && D:\Espressif\python_env\idf5.2_py3.12_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.2.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/build/partition_table/partition-table.bin E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/build/csi_recv_router_local.bin"
+csi_recv_router_local.bin binary size 0xc59c0 bytes. Smallest app partition is 0x100000 bytes. 0x3a640 bytes (23%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\Windows\system32\cmd.exe /C "cd /D E:\other\pyproject\WIFI-SCI-Indoor-Positioning-localdevice\esp-csi\examples\get-started\csi_recv_router_local\build\bootloader\esp-idf\esptool_py && D:\Espressif\python_env\idf5.2_py3.12_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.2.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/build/bootloader/bootloader.bin"
+Bootloader binary size 0x56d0 bytes. 0x2930 bytes (32%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\Windows\system32\cmd.exe /C "cd /D D:\Espressif\frameworks\esp-idf-v5.2.5\components\esptool_py && D:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=D:/Espressif/frameworks/esp-idf-v5.2.5 -D SERIAL_TOOL=D:/Espressif/python_env/idf5.2_py3.12_env/Scripts/python.exe;;D:/Espressif/frameworks/esp-idf-v5.2.5/components/esptool_py/esptool/esptool.py;--chip;esp32c6 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=E:/other/pyproject/WIFI-SCI-Indoor-Positioning-localdevice/esp-csi/examples/get-started/csi_recv_router_local/build -P D:/Espressif/frameworks/esp-idf-v5.2.5/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32c6 -p COM13 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 csi_recv_router_local.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.9.0
+Serial port COM13
+Connecting...
+Chip is ESP32-C6FH4 (QFN32) (revision v0.2)
+Features: WiFi 6, BT 5, IEEE802.15.4
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 98:a3:16:ff:fe:85:80:b8
+BASE MAC: 98:a3:16:85:80:b8
+MAC_EXT: ff:fe
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000d5fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22224 bytes to 13305...
+Writing at 0x00000000... (100 %)
+Wrote 22224 bytes (13305 compressed) at 0x00000000 in 0.2 seconds (effective 871.5 kbit/s)...
+Hash of data verified.
+Compressed 809408 bytes to 505937...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001c7b0... (6 %)
+Writing at 0x000253d9... (9 %)
+Writing at 0x0002da7e... (12 %)
+Writing at 0x00033c57... (16 %)
+Writing at 0x0003a3dd... (19 %)
+Writing at 0x00040ee6... (22 %)
+Writing at 0x0004671d... (25 %)
+Writing at 0x0004c138... (29 %)
+Writing at 0x0005218a... (32 %)
+Writing at 0x000584dd... (35 %)
+Writing at 0x0005e7a2... (38 %)
+Writing at 0x00063f57... (41 %)
+Writing at 0x000698f9... (45 %)
+Writing at 0x0006f4d8... (48 %)
+Writing at 0x000756dd... (51 %)
+Writing at 0x0007b422... (54 %)
+Writing at 0x0008169a... (58 %)
+Writing at 0x000874b1... (61 %)
+Writing at 0x0008d85b... (64 %)
+Writing at 0x00093862... (67 %)
+Writing at 0x00099b8c... (70 %)
+Writing at 0x0009fbca... (74 %)
+Writing at 0x000a5c7c... (77 %)
+Writing at 0x000ab4b4... (80 %)
+Writing at 0x000b0c3d... (83 %)
+Writing at 0x000b66ce... (87 %)
+Writing at 0x000bc4cf... (90 %)
+Writing at 0x000c2c6e... (93 %)
+Writing at 0x000c8c24... (96 %)
+Writing at 0x000ce5fa... (100 %)
+Wrote 809408 bytes (505937 compressed) at 0x00010000 in 3.5 seconds (effective 1824.5 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 236.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
